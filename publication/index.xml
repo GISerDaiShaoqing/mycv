@@ -5,12 +5,45 @@
     <link>https://gisersqdai.top/mycv/publication/</link>
       <atom:link href="https://gisersqdai.top/mycv/publication/index.xml" rel="self" type="application/rss+xml" />
     <description>Publications</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Thu, 08 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://gisersqdai.top/mycv/img/site.png</url>
       <title>Publications</title>
       <link>https://gisersqdai.top/mycv/publication/</link>
     </image>
+    
+    <item>
+      <title>Spatially convergent partial cross mapping for identifying direct causal influence in cross-sectional data</title>
+      <link>https://gisersqdai.top/mycv/publication/commphys-scpcm-causal-discovery/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/publication/commphys-scpcm-causal-discovery/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;featured.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 1. Schematic illustration of SCPCM for identifying direct causal influence in spatial cross-sectional data. Three spatial cross-sectional variables x, y, and z (middle left) arise from a shared latent dynamical system (left), where x exerts both a direct causal influence on z (x → z) and an indirect influence via y (x → y → z). The proposed SCPCM method reconstructs individual shadow manifolds Mx, My, and Mz (middle right) from the observed spatial variables using spatial-lag embedding. Causal influence is then evaluated through cross prediction along distinct pathways: the direct route corresponds to x ⇝ x (predicting x from Mz), while the indirect route follows x ⇝ y ⇝ x (right). By comparing the predictability of the direct route against the indirect route, SCPCM isolates the predictive information uniquely attributable to the direct causal influence of x on z.&lt;/strong&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>High-resolution population density mapping from multi-spectral artificial light at night using a spatial Bayesian stacked ensemble model</title>
+      <link>https://gisersqdai.top/mycv/publication/ems-alan-population-mapping/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/publication/ems-alan-population-mapping/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;featured.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 1. Population and artificial light at night (ALAN) characteristics, along with building footprints, in Shanghai, China: (a) township-level census population counts, (b) ALAN from SDGSAT-1 (Product ID: KX10_GIU_20220405_E121.34_N31.78_202200092684_L4A), with the locations selected for enlarged views marked as 1 and 2. The lower panels show enlarged views of building footprints (left) and the corresponding ALAN imagery (right) at locations 1 and 2, respectively. The framework of the proposed spatial Bayesian stacked ensemble model. ERT, extremely randomized trees; RF, random forest; SVM, support vector machine. Comparisons of (a) land use, (b) estimated population, and &amp;copy; ALAN. The red circles in (b) highlight the contrast in population estimates between residential and industrial areas with low ALAN values.&lt;/strong&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+    <item>
+      <title>How prenatal residential greenness links to congenital heart defects: The role of multi-pollutant mediating pathways and non-linear exposure-response</title>
+      <link>https://gisersqdai.top/mycv/publication/ecoenv-greenness-chd/</link>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/publication/ecoenv-greenness-chd/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;featured.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 1. RCS analysis of NDVI in 500 m. Note: The shaded band indicated the 95% confidence interval. The reference point was set at the 10th percentile of NDVI. Vertical dashed lines denoted the placement of the knots of the spline. Analyses were performed on the propensity-score matched dataset with adjustment for the covariates of the fully adjusted model. Influence mechanisms framework of the UGS on CHDs. Note: The dotted line indicates a link that was not examined in this study but is generally accepted in other studies.&lt;/strong&gt;&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>Co-exposure to CO2 and heatwaves and the risk for diabetes: a multi-center spatial epidemiological study in China</title>

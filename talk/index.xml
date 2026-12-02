@@ -5,12 +5,20 @@
     <link>https://gisersqdai.top/mycv/talk/</link>
       <atom:link href="https://gisersqdai.top/mycv/talk/index.xml" rel="self" type="application/rss+xml" />
     <description>Recent &amp; Upcoming Talks</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Sun, 01 Nov 2026 13:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Sat, 21 Nov 2026 08:05:00 +0000</lastBuildDate>
     <image>
       <url>https://gisersqdai.top/mycv/img/site.png</url>
       <title>Recent &amp; Upcoming Talks</title>
       <link>https://gisersqdai.top/mycv/talk/</link>
     </image>
+    
+    <item>
+      <title>Sensing healthy city: from multimodal geographic data, GeoAI to causal inference</title>
+      <link>https://gisersqdai.top/mycv/talk/cbg2026talks/</link>
+      <pubDate>Sat, 21 Nov 2026 08:05:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/talk/cbg2026talks/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>GISalon No. 49: GIS X health roundtable</title>

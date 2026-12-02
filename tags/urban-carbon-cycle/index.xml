@@ -260,7 +260,7 @@
 
 &lt;p&gt;Cities are typical sources of carbon and a focus of climate-change mitigation. Although there is great potential for reducing emissions in cities, constructing low-carbon emission cities under the carbon-emission reduction target of the 2016 Paris Agreement remains challenging, as there is little scientific evidence for use by government decision-makers. To solve this problem, we must understand the urban carbon-cycle process in greater detail, especially the spatiotemporal variations in carbon sources and sinks. This project maps the urban carbon cycle from both directions: accurate carbon-sink mapping driven by forest inventory and machine learning, fine-scale CO₂ emission mapping with uncertainty assessment, the relationships between CO₂ emissions and urban form, and the application-oriented local carbon emission zone construction.&lt;/p&gt;
 
-&lt;h1 id=&#34;1-carbon-sink-mapping-with-machine-learning-and-spatial-statistics&#34;&gt;1 Carbon sink mapping with machine learning and spatial statistics&lt;/h1&gt;
+&lt;h1 id=&#34;1-forest-carbon-sink-mapping&#34;&gt;1 Forest carbon sink mapping&lt;/h1&gt;
 
 &lt;p&gt;Forests are the only precisely measurable carbon sink. How can we map carbon sinks accurately at low cost? We proposed a combined approach that fuses machine learning with spatial statistics to construct a regional biomass map from non-representative sample units: three machine learning models (SVM, RBF-ANN, and RF) generate plot-level estimates, which are then scaled up through the P-BSHADE spatial statistical model. The combined models outperformed single models in accuracy, providing a practical pathway from sparse field inventory to wall-to-wall biomass mapping.&lt;/p&gt;
 
@@ -276,47 +276,61 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.3390/f12121663&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Forests&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;2-gridded-co₂-emission-maps-and-uncertainty-assessment&#34;&gt;2 Gridded CO₂ emission maps and uncertainty assessment&lt;/h1&gt;
+&lt;p&gt;When high-quality forest inventory data exist, do remote sensing covariates still add value? We evaluated the marginal contribution of optical remote sensing for forest aboveground biomass estimation at the plot scale. The results show that when sufficient high-quality inventory data are available, adding remote sensing brings only marginal gains in estimation accuracy, helping target remote sensing acquisition to the contexts where it truly improves biomass estimates.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&#34;agb-marginal-rs.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 3. Workflow of the study. SA = stand age, CC = canopy cover, T = temperature, P = precipitation, ELE = elevation, SDE = soil depth, SVR = Support Vector Regression, RF = Random Forest, MLP = Multi-Layer Perceptron.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.3390/f17091094&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Forests&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h1 id=&#34;2-co₂-emission-mapping-and-planning-applications&#34;&gt;2 CO₂ emission mapping and planning applications&lt;/h1&gt;
+
+&lt;h2 id=&#34;2-1-gridded-co₂-emission-maps-and-uncertainty-assessment&#34;&gt;2.1 Gridded CO₂ emission maps and uncertainty assessment&lt;/h2&gt;
 
 &lt;p&gt;Cities are the main sources of CO₂ emissions and thus must abate emissions responsibly. We produced fine-scale (residential and transport) CO₂ emission gridded maps by fusing global downscaled and bottom-up elements, and compared them with existing inventories to verify the spatial patterns. Because large uncertainties exist at the urban scale, we further proposed an analytic workflow based on Monte Carlo simulation and bootstrap sampling to quantify the uncertainties propagated from the gridded model and the spatial proxies, finding that fine-resolution (30 m) maps carry a higher degree of uncertainty propagation.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;co2-gridded-compare.gif&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 3. Comparison between our CO₂ emission gridded map and other inventories.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 4. Comparison between our CO₂ emission gridded map and other inventories.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;co2-uncertainty-maps.gif&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 4. The CO₂ gridded emissions maps and uncertainty maps.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 5. The CO₂ gridded emissions maps and uncertainty maps.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/54E8KZkWs2cdp1p2mdlaOg&#34; target=&#34;_blank&#34;&gt;[动态]城市环境研究所在城市尺度二氧化碳排放网格制图的不确定性传播分析取得研究进展&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.dib.2020.105274&#34; target=&#34;_blank&#34;&gt;The database paper was published in &lt;em&gt;Data in Brief&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.3390/rs12233932&#34; target=&#34;_blank&#34;&gt;the uncertainty analysis was published in &lt;em&gt;Remote Sensing&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;3-co₂-emissions-and-urban-form&#34;&gt;3 CO₂ emissions and urban form&lt;/h1&gt;
+&lt;h2 id=&#34;2-2-co₂-emissions-and-urban-form&#34;&gt;2.2 CO₂ emissions and urban form&lt;/h2&gt;
 
 &lt;p&gt;Understanding the spatial distribution of CO₂ emissions is the key to designing low-carbon city development policies. We compared the relationships between urban form fragmentation and CO₂ emissions through an analytic framework composed of Pearson correlation analysis, geographically weighted regression (GWR), and the geographical detector method. The results show that urban form indicators—especially the functional mixed entropy—significantly drive CO₂ emissions, with clear spatial heterogeneity across 31 Chinese cities, and the framework can be applied to urban agglomerations, megacities, and small towns.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;jclp-framework.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 5. The analytical framework.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 6. The analytical framework.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;geo-detector-results.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 6. Geographical detector results for fragmentation factors, PUA, and POID for CO₂ emissions from 4 sources.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 7. Geographical detector results for fragmentation factors, PUA, and POID for CO₂ emissions from 4 sources.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;fme-gwr.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 7. The relation between the functional mixed entropy and the GWR mean regression coefficients in 31 cities. The red, yellow, light blue and blue dots represent the Type I, II, III and IV city, respectively.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 8. The relation between the functional mixed entropy and the GWR mean regression coefficients in 31 cities. The red, yellow, light blue and blue dots represent the Type I, II, III and IV city, respectively.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.jclepro.2019.118659&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Journal of Cleaner Production&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;4-local-carbon-emission-zone-construction&#34;&gt;4 Local carbon emission zone construction&lt;/h1&gt;
+&lt;p&gt;A follow-up study further confirmed the importance of the functional mixed entropy for explaining residential and transport CO₂ emissions in the urban centers of China, consolidating urban-form indicators as actionable levers for low-emission planning.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.jclepro.2022.134947&#34; target=&#34;_blank&#34;&gt;The follow-up was published in &lt;em&gt;Journal of Cleaner Production&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&#34;2-3-local-carbon-emission-zone-construction&#34;&gt;2.3 Local carbon emission zone construction&lt;/h2&gt;
 
 &lt;p&gt;To link research findings with planning practice, we constructed the local carbon emission zone (LCEZ), which links highly urbanized morphology profiles with CO₂ emission intensity to summarize the form characteristics for low-emission control in new communities, providing an operational bridge from carbon mapping to urban design guidelines.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;lcez-flowchart.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 8. The flowchart of the LCEZ construction. Step 1: Luojia1-01 night light image data is the proxy variable of the RTCE map. GWR is geographically weighted regression. Step 2: L is low, M is medium, and H is high; the solid line represents the three key factors; the point is POI; the column is BF; and the line is RD.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 9. The flowchart of the LCEZ construction. Step 1: Luojia1-01 night light image data is the proxy variable of the RTCE map. GWR is geographically weighted regression. Step 2: L is low, M is medium, and H is high; the solid line represents the three key factors; the point is POI; the column is BF; and the line is RD.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.buildenv.2023.111007&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Building and Environment&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 </description>

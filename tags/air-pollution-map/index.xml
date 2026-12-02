@@ -5,12 +5,23 @@
     <link>https://gisersqdai.top/mycv/tags/air-pollution-map/</link>
       <atom:link href="https://gisersqdai.top/mycv/tags/air-pollution-map/index.xml" rel="self" type="application/rss+xml" />
     <description>Air Pollution Map</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Wed, 07 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Wed, 11 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://gisersqdai.top/mycv/img/site.png</url>
       <title>Air Pollution Map</title>
       <link>https://gisersqdai.top/mycv/tags/air-pollution-map/</link>
     </image>
+    
+    <item>
+      <title>How prenatal residential greenness links to congenital heart defects: The role of multi-pollutant mediating pathways and non-linear exposure-response</title>
+      <link>https://gisersqdai.top/mycv/publication/ecoenv-greenness-chd/</link>
+      <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/publication/ecoenv-greenness-chd/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;featured.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 1. RCS analysis of NDVI in 500 m. Note: The shaded band indicated the 95% confidence interval. The reference point was set at the 10th percentile of NDVI. Vertical dashed lines denoted the placement of the knots of the spline. Analyses were performed on the propensity-score matched dataset with adjustment for the covariates of the fully adjusted model. Influence mechanisms framework of the UGS on CHDs. Note: The dotted line indicates a link that was not examined in this study but is generally accepted in other studies.&lt;/strong&gt;&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>The evaluation of health effect of short-term exposure to PM2.5 during spring festival: a case study of 25 cities in the Yangtze Diver Delta</title>
@@ -223,7 +234,7 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.3390/rs10040521&#34; target=&#34;_blank&#34;&gt;The geodetector study was published in &lt;em&gt;Remote Sensing&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.3390/atmos10020055&#34; target=&#34;_blank&#34;&gt;the YRD driver analysis was published in &lt;em&gt;Atmosphere&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;2-daily-pm2-5-mapping-at-1-km-resolution&#34;&gt;2 Daily PM2.5 mapping at 1-km resolution&lt;/h1&gt;
+&lt;h1 id=&#34;2-air-pollution-mapping-at-multiple-scales&#34;&gt;2 Air pollution mapping at multiple scales&lt;/h1&gt;
 
 &lt;p&gt;Station-based monitoring is too sparse to support exposure assessment. We developed a daily PM2.5 mapping approach at 1-km resolution that integrates remote sensing retrieval, meteorological fields, and land use regression, producing wall-to-wall concentration surfaces that capture day-to-day pollution dynamics, such as the heavy pollution episodes during the Spring Festival travel period.&lt;/p&gt;
 
@@ -232,6 +243,10 @@
 &lt;p&gt;&lt;strong&gt;Figure 3. Daily level PM2.5 mapping at 1-km resolution.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.11982/j.supr.20200504&#34; target=&#34;_blank&#34;&gt;The application was published in &lt;em&gt;Shanghai Urban Planning Review&lt;/em&gt; (in Chinese)&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;At the national scale, we further mapped multiple air pollutants over the epidemic course in China, characterizing their spatiotemporal patterns as control measures and reopening reshaped emissions and the co-variation among pollutants.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.3390/rs16071298&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Remote Sensing&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
 &lt;h1 id=&#34;3-health-effects-of-air-pollution-exposure&#34;&gt;3 Health effects of air pollution exposure&lt;/h1&gt;
 

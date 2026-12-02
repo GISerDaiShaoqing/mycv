@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Yuan Han | Shaoqing Dai</title>
+    <link>https://gisersqdai.top/mycv/authors/yuan-han/</link>
+      <atom:link href="https://gisersqdai.top/mycv/authors/yuan-han/index.xml" rel="self" type="application/rss+xml" />
+    <description>Yuan Han</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Sun, 22 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gisersqdai.top/mycv/img/site.png</url>
+      <title>Yuan Han</title>
+      <link>https://gisersqdai.top/mycv/authors/yuan-han/</link>
+    </image>
+    
+    <item>
+      <title>High-resolution population density mapping from multi-spectral artificial light at night using a spatial Bayesian stacked ensemble model</title>
+      <link>https://gisersqdai.top/mycv/publication/ems-alan-population-mapping/</link>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/publication/ems-alan-population-mapping/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;featured.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 1. Population and artificial light at night (ALAN) characteristics, along with building footprints, in Shanghai, China: (a) township-level census population counts, (b) ALAN from SDGSAT-1 (Product ID: KX10_GIU_20220405_E121.34_N31.78_202200092684_L4A), with the locations selected for enlarged views marked as 1 and 2. The lower panels show enlarged views of building footprints (left) and the corresponding ALAN imagery (right) at locations 1 and 2, respectively. The framework of the proposed spatial Bayesian stacked ensemble model. ERT, extremely randomized trees; RF, random forest; SVM, support vector machine. Comparisons of (a) land use, (b) estimated population, and &amp;copy; ALAN. The red circles in (b) highlight the contrast in population estimates between residential and industrial areas with low ALAN values.&lt;/strong&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

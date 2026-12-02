@@ -297,7 +297,7 @@
         
 
         <li class="nav-item">
-          <a class="nav-link " href="/mycv/#news"><span>News</span></a>
+          <a class="nav-link " href="/mycv/#news"><span>Milestones</span></a>
         </li>
 
         
@@ -581,6 +581,28 @@
         
         
 
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/mycv/news/"><span>News</span></a>
+        </li>
+
+        
+        
+
       
       </ul>
       <ul class="navbar-nav ml-auto">
@@ -706,7 +728,7 @@
     <div class="article-style">
       
 
-<p>Spatial-temporal data are the key to handling big data in this era. On the one hand, we need to explore and improve the spatial-temporal GIS theory; on the other hand, big data allow us to revisit classical theories and their applications, such as spatial-temporal human behavior and criminal geography. Scale effect and the modified areal unit problem (MAUP) remain unsolved problems in geographical study. This project improves spatial-temporal geographical theory and its applications through four threads: crime geography, high-resolution mapping of urban elements, spatiotemporal physical activity assessment, and causal discovery with empirical dynamic modeling.</p>
+<p>Spatial-temporal data are the key to handling big data in this era. On the one hand, we need to explore and improve the spatial-temporal GIS theory; on the other hand, big data allow us to revisit classical theories and their applications, such as spatial-temporal human behavior and criminal geography. Scale effect and the modified areal unit problem (MAUP) remain unsolved problems in geographical study. This project improves spatial-temporal geographical theory and its applications through four threads: crime geography, spatiotemporal mapping of urban elements and natural resources, GeoAI-based characterization of spatiotemporal behavior, and causal inference with empirical dynamic modeling.</p>
 
 <h1 id="1-application-of-spatial-statistical-theory-in-crime-geography">1 Application of spatial statistical theory in crime geography</h1>
 
@@ -720,7 +742,7 @@
 
 <p><a href="https://doi.org/10.13249/j.cnki.sgs.2018.08.005" target="_blank">The paper was published in <em>Scientia Geographica Sinica</em> (in Chinese)</a></p>
 
-<h1 id="2-high-resolution-mapping-of-urban-elements">2 High-resolution mapping of urban elements</h1>
+<h1 id="2-spatiotemporal-mapping-of-urban-elements-and-natural-resources">2 Spatiotemporal mapping of urban elements and natural resources</h1>
 
 <p>High-resolution mapping of steel resources accumulated above ground is critical for exploring urban mining and circular economy opportunities. We developed an aggregative downscaling model that fuses gridded population, GDP, and built-up area data to map steel stocks in mainland China at 1 × 1 km resolution. The results show that steel stocks increased from 12,873 to 33,027 t/km² during 1995–2015, and four major clusters possessed over 40% of the national total in 2015, revealing an unbalanced distribution across China.</p>
 
@@ -732,7 +754,23 @@
 
 <p><a href="https://doi.org/10.1016/j.jclepro.2021.126482" target="_blank">The paper was published in <em>Journal of Cleaner Production</em></a></p>
 
-<h1 id="3-spatiotemporal-physical-activity-assessment-with-geoai">3 Spatiotemporal physical activity assessment with GeoAI</h1>
+<p>The same mapping chain extends to natural resources and ecosystems. Drawing on time-series Landsat archives, we monitored the long-term dynamics of eco-environmental quality across China and quantified the driving forces behind its spatiotemporal changes, providing wall-to-wall evidence for ecological restoration and management.</p>
+
+<p><a href="https://doi.org/10.3390/rs16061028" target="_blank">The paper was published in <em>Remote Sensing</em></a></p>
+
+<p>Urban spatial development patterns can also be portrayed with emerging big data: based on government big data, we analyzed the urban spatial development pattern of Beijing, revealing the spatial structure and expansion tendencies of the capital.</p>
+
+<p><a href="https://doi.org/10.3969/j.issn.1672-1586.2016.03.004" target="_blank">The paper was published in <em>Geomatics World</em> (in Chinese)</a></p>
+
+<p>Population mapping follows the same downscaling-to-mapping chain: a contextualized geographically weighted neural network (CGWNN) estimates population density, a multi-output random forest fusing census, remote sensing, and geotagged social media data recovers complete sex and age structures on 100 m grid cells, and a spatial Bayesian stacked ensemble integrating multi-spectral SDGSAT-1 night-time light disaggregates Shanghai census population onto 40 × 40 m grid cells. The full narratives are given in the Spatial Lifecourse Health project.</p>
+
+<p><a href="https://doi.org/10.1016/j.apgeog.2025.103708" target="_blank">CGWNN (<em>Applied Geography</em>)</a>, <a href="https://doi.org/10.1080/13658816.2026.2702485" target="_blank">demographic composition mapping (<em>IJGIS</em>)</a>, and <a href="https://doi.org/10.1016/j.envsoft.2026.107255" target="_blank">SBSE population mapping (<em>Environmental Modelling and Software</em>)</a></p>
+
+<p>A related editorial connects machine learning advances in remote sensing with trustworthy, scalable, and societally valuable applications.</p>
+
+<p><a href="https://doi.org/10.3389/frsen.2026.1931394" target="_blank">The editorial was published in <em>Frontiers in Remote Sensing</em></a></p>
+
+<h1 id="3-geoai-based-characterization-of-spatiotemporal-behavior">3 GeoAI-based characterization of spatiotemporal behavior</h1>
 
 <p>We developed a bikeability evaluation framework by fusing multi-source spatiotemporal big data, revealing the daily and hourly dynamics of cycling friendliness on Xiamen Island.</p>
 
@@ -752,7 +790,9 @@
 
 <p><a href="https://doi.org/10.1016/j.jag.2023.103539" target="_blank">The paper was published in <em>International Journal of Applied Earth Observation and Geoinformation</em></a></p>
 
-<h1 id="4-temporal-causal-discovery-in-urban-data-with-empirical-dynamic-modeling">4 Temporal causal discovery in urban data with empirical dynamic modeling</h1>
+<h1 id="4-spatiotemporal-statistical-models-for-causal-inference">4 Spatiotemporal statistical models for causal inference</h1>
+
+<h2 id="4-1-temporal-causal-discovery-with-tedm">4.1 Temporal causal discovery with tEDM</h2>
 
 <p>Urban systems are complex, nonlinear, and adaptive, and correlation- and regression-based methods often fail to capture their dynamic causal structures. We developed tEDM, an open-source R package that implements and extends empirical dynamic modeling (EDM) for temporal causal discovery in urban data. The package couples a multithreaded C++ computational backend with an R interface, supporting heterogeneous, high-frequency, multivariate, and spatially replicated urban time series, with case studies covering environmental health, carbon-climate dynamics, and epidemic spread.</p>
 
@@ -764,7 +804,7 @@
 
 <p><a href="https://doi.org/10.1016/j.compenvurbsys.2026.102435" target="_blank">The paper was published in <em>Computers, Environment and Urban Systems</em></a></p>
 
-<h1 id="5-measuring-causal-strengths-from-spatial-cross-sectional-data">5 Measuring causal strengths from spatial cross-sectional data</h1>
+<h2 id="4-2-measuring-causal-strengths-from-spatial-cross-sectional-data">4.2 Measuring causal strengths from spatial cross-sectional data</h2>
 
 <p>Quantifying causal strengths from spatial cross-sectional data remains challenging, as existing methods often suffer from high false positive rates. We proposed the Geographical Cross Mapping Cardinality (GCMC) model, which quantifies causal strength based on the intersectional cardinality of neighborhoods in reconstructed state space and evaluates statistical significance with the DeLong placement method. Validated on a simulated causal benchmark and three spatial datasets with known causal structures, GCMC reliably captures causation across weak, moderate, and strong coupling regimes, extending empirical dynamic modeling to spatial cross-sectional inference.</p>
 
@@ -775,6 +815,16 @@
 <p><a href="https://mp.weixin.qq.com/s/umayafEdeB-D7qhXXteXDg" target="_blank">微信推送</a>，<a href="https://github.com/stscl/spEDM" target="_blank">The R package spEDM</a></p>
 
 <p><a href="https://doi.org/10.1080/13658816.2026.2687121" target="_blank">The paper was published in <em>International Journal of Geographical Information Science</em></a></p>
+
+<h2 id="4-3-identifying-direct-causal-influence-from-spatial-cross-sectional-data">4.3 Identifying direct causal influence from spatial cross-sectional data</h2>
+
+<p>GCMC quantifies how strongly two variables are coupled, but telling direct causal influence apart from indirect and spurious associations requires conditioning on other variables. We further proposed the Spatially Convergent Partial Cross Mapping (SCPCM) model, which identifies direct causal influence from spatial cross-sectional data by jointly evaluating pairwise and conditional cross-mapping skills: conditioning on the mediating variable filters out the spurious bidirectional links that pairwise cross mapping suffers from. Benchmark systems with simulated causal structures and two real-world applications demonstrated its ability to identify direct causal influences and its robustness to observational noise, extending state-space-model-based causal inference beyond the temporal domain. The model is implemented in the same open-source spEDM R package.</p>
+
+<p><img src="scpcm-schematic.jpg" alt="" /></p>
+
+<p><strong>Figure 8. Schematic illustration of SCPCM for identifying direct causal influence in spatial cross-sectional data.</strong></p>
+
+<p><a href="https://doi.org/10.1038/s42005-026-02959-z" target="_blank">The paper was published in <em>Communications Physics</em></a></p>
 
     </div>
 
@@ -1127,6 +1177,134 @@
   <div class="media-body">
 
     <h3 class="article-title mb-0 mt-0">
+      <a href="/mycv/publication/commphys-scpcm-causal-discovery/" >Spatially convergent partial cross mapping for identifying direct causal influence in cross-sectional data</a>
+    </h3>
+
+    
+    <div class="article-style">
+      A spatially convergent partial cross mapping model that identifies direct causal influences from spatial cross-sectional data, …
+    </div>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+
+      
+      <div>
+        
+
+
+
+  
+  <span><a href="/mycv/authors/wenbo-lyu/">Wenbo Lyu</a></span>, <span><a href="/mycv/authors/yiming-qin/">Yiming Qin</a></span>, <span><a href="/mycv/authors/pengcheng-zhang/">Pengcheng Zhang</a></span>, <span><a href="/mycv/authors/wen-yi/">Wen Yi</a></span>, <span><a href="/mycv/authors/yongze-song/">Yongze Song</a></span>, <span><a href="/mycv/authors/xiao-li/">Xiao Li</a></span>, <span><a href="/mycv/authors/shaoqing-dai/"><strong>Shaoqing Dai</strong></a></span>, <span><a href="/mycv/authors/tianyu-yuan/">Tianyu Yuan</a></span>, <span><a href="/mycv/authors/chunmiao-zheng/">Chunmiao Zheng</a></span>, <span><a href="/mycv/authors/alfred-stein/">Alfred Stein</a></span>, <span><a href="/mycv/authors/wufan-zhao/">Wufan Zhao</a></span>
+
+      </div>
+      
+    </div>
+
+    
+    <div class="btn-links">
+      
+
+
+
+
+
+
+
+
+
+  
+    
+  
+
+
+
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/202612.pdf" target="_blank" rel="noopener">
+  PDF
+</a>
+
+
+
+<button type="button" class="btn btn-outline-primary my-1 mr-1 btn-sm js-cite-modal"
+        data-filename="/mycv/publication/commphys-scpcm-causal-discovery/cite.bib">
+  Cite
+</button>
+
+
+  
+  
+    
+  
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://github.com/stscl/spEDM" target="_blank" rel="noopener">
+  Code
+</a>
+
+
+
+
+  
+  <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
+    Spatial-Temporal GIS Theory
+  </a>
+  
+
+
+
+
+
+
+
+
+
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.1038/s42005-026-02959-z" target="_blank" rel="noopener">
+  DOI
+</a>
+
+
+
+    </div>
+    
+
+  </div>
+  <div class="ml-3">
+    
+    
+    
+    <a href="/mycv/publication/commphys-scpcm-causal-discovery/" >
+      <img src="/mycv/publication/commphys-scpcm-causal-discovery/featured_hua8dfb0b8219e3aaffef00bd86ab3a768_134867_150x0_resize_q90_lanczos.jpg" alt="">
+    </a>
+    
+  </div>
+</div>
+
+          
+        
+          
+            
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+  
+
+
+<div class="media stream-item">
+  <div class="media-body">
+
+    <h3 class="article-title mb-0 mt-0">
       <a href="/mycv/publication/frs-ml-remote-sensing-editorial/" >Editorial: Machine learning for advanced remote sensing: from theory to applications and societal impact</a>
     </h3>
 
@@ -1164,6 +1342,7 @@
 
 
 
+
   
     
   
@@ -1187,7 +1366,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -1278,6 +1457,7 @@
 
 
 
+
   
     
   
@@ -1309,7 +1489,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -1421,6 +1601,7 @@
 
 
 
+
   
     
   
@@ -1452,7 +1633,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -1564,6 +1745,7 @@
 
 
 
+
   
     
   
@@ -1587,13 +1769,13 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-visual-intelligence/">
-    Project
+    Urban Visual Intelligence
   </a>
   
 
@@ -1622,6 +1804,121 @@
     <a href="/mycv/publication/habitati-svi-3dhpm/" >
       <img src="/mycv/publication/habitati-svi-3dhpm/featured_hu40f8225ff6cfed69b70c0edbfa2dc8d5_492973_150x0_resize_q90_lanczos.jpg" alt="">
     </a>
+    
+  </div>
+</div>
+
+          
+        
+          
+            
+
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+
+  
+
+
+<div class="media stream-item">
+  <div class="media-body">
+
+    <h3 class="article-title mb-0 mt-0">
+      <a href="/mycv/publication/long-term-ecoquality-rs/" >Long-Term Dynamic Monitoring and Driving Force Analysis of Eco-Environmental Quality in China</a>
+    </h3>
+
+    
+    <div class="article-style">
+      Accurate assessments of the historical and current status of eco-environmental quality (EEQ) are essential for governments to have a …
+    </div>
+    
+
+    <div class="stream-meta article-metadata">
+
+      
+
+      
+      <div>
+        
+
+
+
+  
+  <span><a href="/mycv/authors/weiwei-zhang/">Weiwei Zhang</a></span>, <span><a href="/mycv/authors/zixi-liu/">Zixi Liu</a></span>, <span><a href="/mycv/authors/kun-qin/">Kun Qin</a></span>, <span><a href="/mycv/authors/shaoqing-dai/"><strong>Shaoqing Dai</strong></a></span>, <span><a href="/mycv/authors/huiyuan-lu/">Huiyuan Lu</a></span>, <span><a href="/mycv/authors/miao-lu/">Miao Lu</a></span>, <span><a href="/mycv/authors/jianwan-ji/">Jianwan Ji</a></span>, <span><a href="/mycv/authors/zhaohui-yang/">Zhaohui Yang</a></span>, <span><a href="/mycv/authors/chao-chen/">Chao Chen</a></span>, <span><a href="/mycv/authors/peng-jia/">Peng Jia</a></span>
+
+      </div>
+      
+    </div>
+
+    
+    <div class="btn-links">
+      
+
+
+
+
+
+
+
+
+
+  
+    
+  
+
+
+
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/202403.pdf" target="_blank" rel="noopener">
+  PDF
+</a>
+
+
+
+<button type="button" class="btn btn-outline-primary my-1 mr-1 btn-sm js-cite-modal"
+        data-filename="/mycv/publication/long-term-ecoquality-rs/cite.bib">
+  Cite
+</button>
+
+
+
+
+
+  
+  <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
+    Spatial-Temporal GIS Theory
+  </a>
+  
+
+
+
+
+
+
+
+
+
+<a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="https://doi.org/10.3390/rs16061028" target="_blank" rel="noopener">
+  DOI
+</a>
+
+
+
+    </div>
+    
+
+  </div>
+  <div class="ml-3">
+    
     
   </div>
 </div>
@@ -1689,6 +1986,7 @@
 
 
 
+
   
     
   
@@ -1712,19 +2010,19 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-lifecourse-health/">
-    Project
+    Spatial Lifecourse Health
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-visual-intelligence/">
-    Project
+    Urban Visual Intelligence
   </a>
   
 
@@ -1844,6 +2142,7 @@
 
 
 
+
   
 
 
@@ -1856,13 +2155,13 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-lifecourse-health/">
-    Project
+    Spatial Lifecourse Health
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -1949,6 +2248,7 @@
 
 
 
+
   
     
   
@@ -1972,7 +2272,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -2079,6 +2379,7 @@
 
 
 
+
   
 
 
@@ -2096,13 +2397,13 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-lifecourse-health/">
-    Project
+    Spatial Lifecourse Health
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -2189,6 +2490,7 @@
 
 
 
+
   
     
   
@@ -2212,7 +2514,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -2319,6 +2621,7 @@
 
 
 
+
   
     
   
@@ -2342,7 +2645,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -2462,6 +2765,7 @@
 
 
 
+
   
     
   
@@ -2485,7 +2789,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -2583,6 +2887,7 @@
 
 
 
+
   
 
 
@@ -2595,19 +2900,19 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-lifecourse-health/">
-    Project
+    Spatial Lifecourse Health
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2710,6 +3015,7 @@
 
 
 
+
   
 
 
@@ -2722,7 +3028,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
@@ -2846,6 +3152,7 @@
 
 
 
+
   
 
 
@@ -2858,7 +3165,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 

@@ -379,7 +379,7 @@
       <guid>https://gisersqdai.top/mycv/project/spatial-temporal-gis-theory/</guid>
       <description>
 
-&lt;p&gt;Spatial-temporal data are the key to handling big data in this era. On the one hand, we need to explore and improve the spatial-temporal GIS theory; on the other hand, big data allow us to revisit classical theories and their applications, such as spatial-temporal human behavior and criminal geography. Scale effect and the modified areal unit problem (MAUP) remain unsolved problems in geographical study. This project improves spatial-temporal geographical theory and its applications through four threads: crime geography, high-resolution mapping of urban elements, spatiotemporal physical activity assessment, and causal discovery with empirical dynamic modeling.&lt;/p&gt;
+&lt;p&gt;Spatial-temporal data are the key to handling big data in this era. On the one hand, we need to explore and improve the spatial-temporal GIS theory; on the other hand, big data allow us to revisit classical theories and their applications, such as spatial-temporal human behavior and criminal geography. Scale effect and the modified areal unit problem (MAUP) remain unsolved problems in geographical study. This project improves spatial-temporal geographical theory and its applications through four threads: crime geography, spatiotemporal mapping of urban elements and natural resources, GeoAI-based characterization of spatiotemporal behavior, and causal inference with empirical dynamic modeling.&lt;/p&gt;
 
 &lt;h1 id=&#34;1-application-of-spatial-statistical-theory-in-crime-geography&#34;&gt;1 Application of spatial statistical theory in crime geography&lt;/h1&gt;
 
@@ -393,7 +393,7 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.13249/j.cnki.sgs.2018.08.005&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Scientia Geographica Sinica&lt;/em&gt; (in Chinese)&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;2-high-resolution-mapping-of-urban-elements&#34;&gt;2 High-resolution mapping of urban elements&lt;/h1&gt;
+&lt;h1 id=&#34;2-spatiotemporal-mapping-of-urban-elements-and-natural-resources&#34;&gt;2 Spatiotemporal mapping of urban elements and natural resources&lt;/h1&gt;
 
 &lt;p&gt;High-resolution mapping of steel resources accumulated above ground is critical for exploring urban mining and circular economy opportunities. We developed an aggregative downscaling model that fuses gridded population, GDP, and built-up area data to map steel stocks in mainland China at 1 × 1 km resolution. The results show that steel stocks increased from 12,873 to 33,027 t/km² during 1995–2015, and four major clusters possessed over 40% of the national total in 2015, revealing an unbalanced distribution across China.&lt;/p&gt;
 
@@ -405,7 +405,23 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.jclepro.2021.126482&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Journal of Cleaner Production&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;3-spatiotemporal-physical-activity-assessment-with-geoai&#34;&gt;3 Spatiotemporal physical activity assessment with GeoAI&lt;/h1&gt;
+&lt;p&gt;The same mapping chain extends to natural resources and ecosystems. Drawing on time-series Landsat archives, we monitored the long-term dynamics of eco-environmental quality across China and quantified the driving forces behind its spatiotemporal changes, providing wall-to-wall evidence for ecological restoration and management.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.3390/rs16061028&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Remote Sensing&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Urban spatial development patterns can also be portrayed with emerging big data: based on government big data, we analyzed the urban spatial development pattern of Beijing, revealing the spatial structure and expansion tendencies of the capital.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.3969/j.issn.1672-1586.2016.03.004&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Geomatics World&lt;/em&gt; (in Chinese)&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Population mapping follows the same downscaling-to-mapping chain: a contextualized geographically weighted neural network (CGWNN) estimates population density, a multi-output random forest fusing census, remote sensing, and geotagged social media data recovers complete sex and age structures on 100 m grid cells, and a spatial Bayesian stacked ensemble integrating multi-spectral SDGSAT-1 night-time light disaggregates Shanghai census population onto 40 × 40 m grid cells. The full narratives are given in the Spatial Lifecourse Health project.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.apgeog.2025.103708&#34; target=&#34;_blank&#34;&gt;CGWNN (&lt;em&gt;Applied Geography&lt;/em&gt;)&lt;/a&gt;, &lt;a href=&#34;https://doi.org/10.1080/13658816.2026.2702485&#34; target=&#34;_blank&#34;&gt;demographic composition mapping (&lt;em&gt;IJGIS&lt;/em&gt;)&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.1016/j.envsoft.2026.107255&#34; target=&#34;_blank&#34;&gt;SBSE population mapping (&lt;em&gt;Environmental Modelling and Software&lt;/em&gt;)&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;A related editorial connects machine learning advances in remote sensing with trustworthy, scalable, and societally valuable applications.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.3389/frsen.2026.1931394&#34; target=&#34;_blank&#34;&gt;The editorial was published in &lt;em&gt;Frontiers in Remote Sensing&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h1 id=&#34;3-geoai-based-characterization-of-spatiotemporal-behavior&#34;&gt;3 GeoAI-based characterization of spatiotemporal behavior&lt;/h1&gt;
 
 &lt;p&gt;We developed a bikeability evaluation framework by fusing multi-source spatiotemporal big data, revealing the daily and hourly dynamics of cycling friendliness on Xiamen Island.&lt;/p&gt;
 
@@ -425,7 +441,9 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.jag.2023.103539&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;International Journal of Applied Earth Observation and Geoinformation&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;4-temporal-causal-discovery-in-urban-data-with-empirical-dynamic-modeling&#34;&gt;4 Temporal causal discovery in urban data with empirical dynamic modeling&lt;/h1&gt;
+&lt;h1 id=&#34;4-spatiotemporal-statistical-models-for-causal-inference&#34;&gt;4 Spatiotemporal statistical models for causal inference&lt;/h1&gt;
+
+&lt;h2 id=&#34;4-1-temporal-causal-discovery-with-tedm&#34;&gt;4.1 Temporal causal discovery with tEDM&lt;/h2&gt;
 
 &lt;p&gt;Urban systems are complex, nonlinear, and adaptive, and correlation- and regression-based methods often fail to capture their dynamic causal structures. We developed tEDM, an open-source R package that implements and extends empirical dynamic modeling (EDM) for temporal causal discovery in urban data. The package couples a multithreaded C++ computational backend with an R interface, supporting heterogeneous, high-frequency, multivariate, and spatially replicated urban time series, with case studies covering environmental health, carbon-climate dynamics, and epidemic spread.&lt;/p&gt;
 
@@ -437,7 +455,7 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.compenvurbsys.2026.102435&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Computers, Environment and Urban Systems&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;5-measuring-causal-strengths-from-spatial-cross-sectional-data&#34;&gt;5 Measuring causal strengths from spatial cross-sectional data&lt;/h1&gt;
+&lt;h2 id=&#34;4-2-measuring-causal-strengths-from-spatial-cross-sectional-data&#34;&gt;4.2 Measuring causal strengths from spatial cross-sectional data&lt;/h2&gt;
 
 &lt;p&gt;Quantifying causal strengths from spatial cross-sectional data remains challenging, as existing methods often suffer from high false positive rates. We proposed the Geographical Cross Mapping Cardinality (GCMC) model, which quantifies causal strength based on the intersectional cardinality of neighborhoods in reconstructed state space and evaluates statistical significance with the DeLong placement method. Validated on a simulated causal benchmark and three spatial datasets with known causal structures, GCMC reliably captures causation across weak, moderate, and strong coupling regimes, extending empirical dynamic modeling to spatial cross-sectional inference.&lt;/p&gt;
 
@@ -448,6 +466,16 @@
 &lt;p&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/umayafEdeB-D7qhXXteXDg&#34; target=&#34;_blank&#34;&gt;微信推送&lt;/a&gt;，&lt;a href=&#34;https://github.com/stscl/spEDM&#34; target=&#34;_blank&#34;&gt;The R package spEDM&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1080/13658816.2026.2687121&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;International Journal of Geographical Information Science&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&#34;4-3-identifying-direct-causal-influence-from-spatial-cross-sectional-data&#34;&gt;4.3 Identifying direct causal influence from spatial cross-sectional data&lt;/h2&gt;
+
+&lt;p&gt;GCMC quantifies how strongly two variables are coupled, but telling direct causal influence apart from indirect and spurious associations requires conditioning on other variables. We further proposed the Spatially Convergent Partial Cross Mapping (SCPCM) model, which identifies direct causal influence from spatial cross-sectional data by jointly evaluating pairwise and conditional cross-mapping skills: conditioning on the mediating variable filters out the spurious bidirectional links that pairwise cross mapping suffers from. Benchmark systems with simulated causal structures and two real-world applications demonstrated its ability to identify direct causal influences and its robustness to observational noise, extending state-space-model-based causal inference beyond the temporal domain. The model is implemented in the same open-source spEDM R package.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&#34;scpcm-schematic.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 8. Schematic illustration of SCPCM for identifying direct causal influence in spatial cross-sectional data.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1038/s42005-026-02959-z&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Communications Physics&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     

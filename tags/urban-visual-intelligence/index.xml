@@ -165,9 +165,9 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.isprsjprs.2026.03.049&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;ISPRS Journal of Photogrammetry and Remote Sensing&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;2-visual-auditing-of-built-environments&#34;&gt;2 Visual auditing of built environments&lt;/h1&gt;
+&lt;h1 id=&#34;2-svi-based-auditing-of-built-environments-with-geoai-and-mllms&#34;&gt;2 SVI-based auditing of built environments with GeoAI and MLLMs&lt;/h1&gt;
 
-&lt;p&gt;How can SVI be used to audit built environments in a systematic and reproducible way? We conducted a systematic review of street view imagery-based built environment auditing tools, synthesizing the auditing dimensions (eye-level and sky-view angles), the detection and segmentation models behind them, and their applications across countries and research groups. Furthermore, we extended the auditing from 2D facades to 3D vertical cities by developing a 3D hedonic price model (3D HPM) that quantifies vertical urban features from SVI with machine learning for vertically developed cities.&lt;/p&gt;
+&lt;p&gt;How can SVI be used to audit built environments in a systematic and reproducible way? We conducted a systematic review of street view imagery-based built environment auditing tools, synthesizing the auditing dimensions (eye-level and sky-view angles), the detection and segmentation models behind them—spanning classical detectors to deep-learning GeoAI and emerging MLLM pipelines—and their applications across countries and research groups. Furthermore, we extended the auditing from 2D facades to 3D vertical cities by developing a 3D hedonic price model (3D HPM) that quantifies vertical urban features from SVI with machine learning for vertically developed cities.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;bea-tools.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
@@ -179,7 +179,7 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1080/13658816.2024.2336034&#34; target=&#34;_blank&#34;&gt;The review was published in &lt;em&gt;IJGIS&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.1016/j.habitatint.2025.103288&#34; target=&#34;_blank&#34;&gt;the 3D HPM study was published in &lt;em&gt;Habitat International&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;3-eye-level-greenery-and-multi-source-urban-analysis&#34;&gt;3 Eye-level greenery and multi-source urban analysis&lt;/h1&gt;
+&lt;h1 id=&#34;3-street-view-imagery-derived-urban-sensing-and-urban-analytics&#34;&gt;3 Street view imagery–derived urban sensing and urban analytics&lt;/h1&gt;
 
 &lt;p&gt;Eye-level greenery often diverges from what aerial indicators suggest. We introduced a multi-perspective framework integrating the aerial perspective (NDVI) and the human-centric perspective (GVI) with urban morphological, socioeconomic, and topographic indicators, revealing how urban expansion reshapes the spatial relationships between urban green space and urban morphology in Guangzhou. We also fused SVI-based semantic segmentation with multi-source geospatial big data to assess the spatiotemporal dynamics of bikeability in Xiamen, evaluating daily safety, comfort, accessibility, and vitality of street cycling environments.&lt;/p&gt;
 

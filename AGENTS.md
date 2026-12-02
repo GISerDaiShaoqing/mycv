@@ -11,6 +11,8 @@
 - **部署**：`hugo --theme=academic --baseUrl="https://gisersqdai.top/mycv/"` 生成 `public/`；`public/` 是独立 git 仓库，推送到 GitHub Pages（`GISerDaiShaoqing/mycv`）后站点上线。源码仓库推 Gitee。README 与 AGENTS.md 需复制一份进 `public/`（随发布仓库上 GitHub），文档更新后记得同步。
 - 站点部署在 `/mycv/` 子路径下：news 等页面中指向站内的相对链接沿用现有写法（如 `../mycv/publication/<slug>`）。
 - Git 提交信息惯例：`Update YYYYMMDD`（如 `Update 20260128`）。**不要主动 commit/push**，除非用户明确要求。
+- **本机工具路径**：PATH 上的 `python`/`python3` 是 Microsoft Store 空壳（执行无输出），Python 一律用 Miniconda 绝对路径 `D:\Users\DELL\miniconda3\python.exe`（bash 写法 `/d/Users/DELL/miniconda3/python.exe`，Python 3.12.4）；`magick`、`pdfimages`、`pdftoppm`、`pdftotext` 已在 PATH。
+- **中途临时文件收尾清理**：抓取的网页、pdfimages 中间产物等临时文件放系统临时目录，构建验证通过并确认落位后删除，不留垃圾。
 
 ## 内容类型速查
 

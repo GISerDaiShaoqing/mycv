@@ -297,7 +297,7 @@
         
 
         <li class="nav-item">
-          <a class="nav-link " href="/mycv/#news"><span>News</span></a>
+          <a class="nav-link " href="/mycv/#news"><span>Milestones</span></a>
         </li>
 
         
@@ -581,6 +581,28 @@
         
         
 
+        
+
+        
+        
+        
+          
+        
+
+        
+        
+        
+        
+        
+        
+
+        <li class="nav-item">
+          <a class="nav-link " href="/mycv/news/"><span>News</span></a>
+        </li>
+
+        
+        
+
       
       </ul>
       <ul class="navbar-nav ml-auto">
@@ -708,7 +730,7 @@
 
 <p>Cities are typical sources of carbon and a focus of climate-change mitigation. Although there is great potential for reducing emissions in cities, constructing low-carbon emission cities under the carbon-emission reduction target of the 2016 Paris Agreement remains challenging, as there is little scientific evidence for use by government decision-makers. To solve this problem, we must understand the urban carbon-cycle process in greater detail, especially the spatiotemporal variations in carbon sources and sinks. This project maps the urban carbon cycle from both directions: accurate carbon-sink mapping driven by forest inventory and machine learning, fine-scale CO₂ emission mapping with uncertainty assessment, the relationships between CO₂ emissions and urban form, and the application-oriented local carbon emission zone construction.</p>
 
-<h1 id="1-carbon-sink-mapping-with-machine-learning-and-spatial-statistics">1 Carbon sink mapping with machine learning and spatial statistics</h1>
+<h1 id="1-forest-carbon-sink-mapping">1 Forest carbon sink mapping</h1>
 
 <p>Forests are the only precisely measurable carbon sink. How can we map carbon sinks accurately at low cost? We proposed a combined approach that fuses machine learning with spatial statistics to construct a regional biomass map from non-representative sample units: three machine learning models (SVM, RBF-ANN, and RF) generate plot-level estimates, which are then scaled up through the P-BSHADE spatial statistical model. The combined models outperformed single models in accuracy, providing a practical pathway from sparse field inventory to wall-to-wall biomass mapping.</p>
 
@@ -724,47 +746,61 @@
 
 <p><a href="https://doi.org/10.3390/f12121663" target="_blank">The paper was published in <em>Forests</em></a></p>
 
-<h1 id="2-gridded-co₂-emission-maps-and-uncertainty-assessment">2 Gridded CO₂ emission maps and uncertainty assessment</h1>
+<p>When high-quality forest inventory data exist, do remote sensing covariates still add value? We evaluated the marginal contribution of optical remote sensing for forest aboveground biomass estimation at the plot scale. The results show that when sufficient high-quality inventory data are available, adding remote sensing brings only marginal gains in estimation accuracy, helping target remote sensing acquisition to the contexts where it truly improves biomass estimates.</p>
+
+<p><img src="agb-marginal-rs.jpg" alt="" /></p>
+
+<p><strong>Figure 3. Workflow of the study. SA = stand age, CC = canopy cover, T = temperature, P = precipitation, ELE = elevation, SDE = soil depth, SVR = Support Vector Regression, RF = Random Forest, MLP = Multi-Layer Perceptron.</strong></p>
+
+<p><a href="https://doi.org/10.3390/f17091094" target="_blank">The paper was published in <em>Forests</em></a></p>
+
+<h1 id="2-co₂-emission-mapping-and-planning-applications">2 CO₂ emission mapping and planning applications</h1>
+
+<h2 id="2-1-gridded-co₂-emission-maps-and-uncertainty-assessment">2.1 Gridded CO₂ emission maps and uncertainty assessment</h2>
 
 <p>Cities are the main sources of CO₂ emissions and thus must abate emissions responsibly. We produced fine-scale (residential and transport) CO₂ emission gridded maps by fusing global downscaled and bottom-up elements, and compared them with existing inventories to verify the spatial patterns. Because large uncertainties exist at the urban scale, we further proposed an analytic workflow based on Monte Carlo simulation and bootstrap sampling to quantify the uncertainties propagated from the gridded model and the spatial proxies, finding that fine-resolution (30 m) maps carry a higher degree of uncertainty propagation.</p>
 
 <p><img src="co2-gridded-compare.gif" alt="" /></p>
 
-<p><strong>Figure 3. Comparison between our CO₂ emission gridded map and other inventories.</strong></p>
+<p><strong>Figure 4. Comparison between our CO₂ emission gridded map and other inventories.</strong></p>
 
 <p><img src="co2-uncertainty-maps.gif" alt="" /></p>
 
-<p><strong>Figure 4. The CO₂ gridded emissions maps and uncertainty maps.</strong></p>
+<p><strong>Figure 5. The CO₂ gridded emissions maps and uncertainty maps.</strong></p>
 
 <p><a href="https://mp.weixin.qq.com/s/54E8KZkWs2cdp1p2mdlaOg" target="_blank">[动态]城市环境研究所在城市尺度二氧化碳排放网格制图的不确定性传播分析取得研究进展</a></p>
 
 <p><a href="https://doi.org/10.1016/j.dib.2020.105274" target="_blank">The database paper was published in <em>Data in Brief</em></a>, and <a href="https://doi.org/10.3390/rs12233932" target="_blank">the uncertainty analysis was published in <em>Remote Sensing</em></a></p>
 
-<h1 id="3-co₂-emissions-and-urban-form">3 CO₂ emissions and urban form</h1>
+<h2 id="2-2-co₂-emissions-and-urban-form">2.2 CO₂ emissions and urban form</h2>
 
 <p>Understanding the spatial distribution of CO₂ emissions is the key to designing low-carbon city development policies. We compared the relationships between urban form fragmentation and CO₂ emissions through an analytic framework composed of Pearson correlation analysis, geographically weighted regression (GWR), and the geographical detector method. The results show that urban form indicators—especially the functional mixed entropy—significantly drive CO₂ emissions, with clear spatial heterogeneity across 31 Chinese cities, and the framework can be applied to urban agglomerations, megacities, and small towns.</p>
 
 <p><img src="jclp-framework.jpg" alt="" /></p>
 
-<p><strong>Figure 5. The analytical framework.</strong></p>
+<p><strong>Figure 6. The analytical framework.</strong></p>
 
 <p><img src="geo-detector-results.jpg" alt="" /></p>
 
-<p><strong>Figure 6. Geographical detector results for fragmentation factors, PUA, and POID for CO₂ emissions from 4 sources.</strong></p>
+<p><strong>Figure 7. Geographical detector results for fragmentation factors, PUA, and POID for CO₂ emissions from 4 sources.</strong></p>
 
 <p><img src="fme-gwr.jpg" alt="" /></p>
 
-<p><strong>Figure 7. The relation between the functional mixed entropy and the GWR mean regression coefficients in 31 cities. The red, yellow, light blue and blue dots represent the Type I, II, III and IV city, respectively.</strong></p>
+<p><strong>Figure 8. The relation between the functional mixed entropy and the GWR mean regression coefficients in 31 cities. The red, yellow, light blue and blue dots represent the Type I, II, III and IV city, respectively.</strong></p>
 
 <p><a href="https://doi.org/10.1016/j.jclepro.2019.118659" target="_blank">The paper was published in <em>Journal of Cleaner Production</em></a></p>
 
-<h1 id="4-local-carbon-emission-zone-construction">4 Local carbon emission zone construction</h1>
+<p>A follow-up study further confirmed the importance of the functional mixed entropy for explaining residential and transport CO₂ emissions in the urban centers of China, consolidating urban-form indicators as actionable levers for low-emission planning.</p>
+
+<p><a href="https://doi.org/10.1016/j.jclepro.2022.134947" target="_blank">The follow-up was published in <em>Journal of Cleaner Production</em></a></p>
+
+<h2 id="2-3-local-carbon-emission-zone-construction">2.3 Local carbon emission zone construction</h2>
 
 <p>To link research findings with planning practice, we constructed the local carbon emission zone (LCEZ), which links highly urbanized morphology profiles with CO₂ emission intensity to summarize the form characteristics for low-emission control in new communities, providing an operational bridge from carbon mapping to urban design guidelines.</p>
 
 <p><img src="lcez-flowchart.jpg" alt="" /></p>
 
-<p><strong>Figure 8. The flowchart of the LCEZ construction. Step 1: Luojia1-01 night light image data is the proxy variable of the RTCE map. GWR is geographically weighted regression. Step 2: L is low, M is medium, and H is high; the solid line represents the three key factors; the point is POI; the column is BF; and the line is RD.</strong></p>
+<p><strong>Figure 9. The flowchart of the LCEZ construction. Step 1: Luojia1-01 night light image data is the proxy variable of the RTCE map. GWR is geographically weighted regression. Step 2: L is low, M is medium, and H is high; the solid line represents the three key factors; the point is POI; the column is BF; and the line is RD.</strong></p>
 
 <p><a href="https://doi.org/10.1016/j.buildenv.2023.111007" target="_blank">The paper was published in <em>Building and Environment</em></a></p>
 
@@ -1164,6 +1200,7 @@
 
 
 
+
   
     
   
@@ -1187,7 +1224,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1283,6 +1320,7 @@
 
 
 
+
   
     
   
@@ -1306,7 +1344,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1397,6 +1435,7 @@
 
 
 
+
   
     
   
@@ -1415,7 +1454,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1502,6 +1541,7 @@
 
 
 
+
   
     
   
@@ -1520,7 +1560,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1607,6 +1647,7 @@
 
 
 
+
   
     
   
@@ -1625,7 +1666,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1712,6 +1753,7 @@
 
 
 
+
   
     
   
@@ -1735,7 +1777,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1842,6 +1884,7 @@
 
 
 
+
   
     
   
@@ -1865,7 +1908,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -1993,6 +2036,7 @@
 
 
 
+
   
     
   
@@ -2024,7 +2068,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2168,6 +2212,7 @@
 
 
 
+
   
     
   
@@ -2199,7 +2244,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2298,6 +2343,7 @@
 
 
 
+
   
     
   
@@ -2329,7 +2375,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2449,6 +2495,7 @@
 
 
 
+
   
 
 
@@ -2466,7 +2513,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2553,6 +2600,7 @@
 
 
 
+
   
     
   
@@ -2576,7 +2624,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2683,6 +2731,7 @@
 
 
 
+
   
 
 
@@ -2700,7 +2749,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2787,6 +2836,7 @@
 
 
 
+
   
 
 
@@ -2804,7 +2854,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -2898,6 +2948,7 @@
 
 
 
+
   
 
 
@@ -2910,19 +2961,19 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-temporal-gis-theory/">
-    Project
+    Spatial-Temporal GIS Theory
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/spatial-lifecourse-health/">
-    Project
+    Spatial Lifecourse Health
   </a>
   
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -3025,6 +3076,7 @@
 
 
 
+
   
 
 
@@ -3045,7 +3097,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 
@@ -3156,6 +3208,7 @@
 
 
 
+
   
 
 
@@ -3168,7 +3221,7 @@
 
   
   <a class="btn btn-outline-primary my-1 mr-1 btn-sm" href="/mycv/project/urban-carbon-cycle/">
-    Project
+    Urban Carbon Cycle
   </a>
   
 

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Pengcheng Zhang | Shaoqing Dai</title>
+    <link>https://gisersqdai.top/mycv/authors/pengcheng-zhang/</link>
+      <atom:link href="https://gisersqdai.top/mycv/authors/pengcheng-zhang/index.xml" rel="self" type="application/rss+xml" />
+    <description>Pengcheng Zhang</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>https://gisersqdai.top/mycv/img/site.png</url>
+      <title>Pengcheng Zhang</title>
+      <link>https://gisersqdai.top/mycv/authors/pengcheng-zhang/</link>
+    </image>
+    
+    <item>
+      <title>Spatially convergent partial cross mapping for identifying direct causal influence in cross-sectional data</title>
+      <link>https://gisersqdai.top/mycv/publication/commphys-scpcm-causal-discovery/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/publication/commphys-scpcm-causal-discovery/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;featured.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 1. Schematic illustration of SCPCM for identifying direct causal influence in spatial cross-sectional data. Three spatial cross-sectional variables x, y, and z (middle left) arise from a shared latent dynamical system (left), where x exerts both a direct causal influence on z (x → z) and an indirect influence via y (x → y → z). The proposed SCPCM method reconstructs individual shadow manifolds Mx, My, and Mz (middle right) from the observed spatial variables using spatial-lag embedding. Causal influence is then evaluated through cross prediction along distinct pathways: the direct route corresponds to x ⇝ x (predicting x from Mz), while the indirect route follows x ⇝ y ⇝ x (right). By comparing the predictability of the direct route against the indirect route, SCPCM isolates the predictive information uniquely attributable to the direct causal influence of x on z.&lt;/strong&gt;&lt;/p&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

@@ -5,12 +5,20 @@
     <link>https://gisersqdai.top/mycv/tags/spatial-lifecourse-health/</link>
       <atom:link href="https://gisersqdai.top/mycv/tags/spatial-lifecourse-health/index.xml" rel="self" type="application/rss+xml" />
     <description>Spatial Lifecourse Health</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Sat, 24 Oct 2026 09:16:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>© 2016-2025 Shaoqing Dai</copyright><lastBuildDate>Sat, 21 Nov 2026 08:05:00 +0000</lastBuildDate>
     <image>
       <url>https://gisersqdai.top/mycv/img/site.png</url>
       <title>Spatial Lifecourse Health</title>
       <link>https://gisersqdai.top/mycv/tags/spatial-lifecourse-health/</link>
     </image>
+    
+    <item>
+      <title>Sensing healthy city: from multimodal geographic data, GeoAI to causal inference</title>
+      <link>https://gisersqdai.top/mycv/talk/cbg2026talks/</link>
+      <pubDate>Sat, 21 Nov 2026 08:05:00 +0000</pubDate>
+      <guid>https://gisersqdai.top/mycv/talk/cbg2026talks/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>Sensing healthy city: from multimodal geographic data, GeoAI to causal inference</title>
@@ -644,7 +652,7 @@
       <guid>https://gisersqdai.top/mycv/project/spatial-lifecourse-health/</guid>
       <description>
 
-&lt;p&gt;Spatial Lifecourse Health was proposed by my supervisor, Prof. Peng Jia in &lt;a href=&#34;https://doi.org/10.1016/S2542-5196(18)30245-6&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;Lancet Planetary Health&lt;/em&gt;&lt;/a&gt;. It is an emerging framework that integrates life-course theory with spatial thinking to understand how places shape health across the life span, and it is now also applied to infectious diseases such as the COVID-19 pandemic. The top 10 research priorities in spatial lifecourse epidemiology and the &lt;a href=&#34;https://doi.org/10.1016/j.jadohealth.2019.11.296&#34; target=&#34;_blank&#34;&gt;ISLE-ReSt reporting standards&lt;/a&gt; have been published to guide this field. My PhD project applies Earth observation (Google Earth Engine), geospatial big data (street view image segmentation), and spatial statistical models to health geography and spatial epidemiology, covering obesity, infectious diseases, non-communicable diseases, and air pollution exposure.&lt;/p&gt;
+&lt;p&gt;Spatial Lifecourse Health was proposed by Jia (2019) in &lt;a href=&#34;https://doi.org/10.1016/S2542-5196(18)30245-6&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;Lancet Planetary Health&lt;/em&gt;&lt;/a&gt;. It is an emerging framework that integrates life-course theory with spatial thinking to understand how places shape health across the life span, and it is now also applied to infectious diseases such as the COVID-19 pandemic. The top 10 research priorities in spatial lifecourse epidemiology and the &lt;a href=&#34;https://doi.org/10.1016/j.jadohealth.2019.11.296&#34; target=&#34;_blank&#34;&gt;ISLE-ReSt reporting standards&lt;/a&gt; have been published to guide this field. The state of the art of lifecourse cohort establishment has also been reviewed in &lt;a href=&#34;https://doi.org/10.46234/ccdcw2024.058&#34; target=&#34;_blank&#34;&gt;&lt;em&gt;China CDC Weekly&lt;/em&gt;&lt;/a&gt;. My PhD project applies Earth observation (Google Earth Engine), geospatial big data (street view image segmentation), and spatial statistical models to health geography and spatial epidemiology, covering obesity, infectious diseases, and the health effects of green space, air pollution, and climate exposures across the life course.&lt;/p&gt;
 
 &lt;h1 id=&#34;1-obesity-and-obesogenic-environments&#34;&gt;1 Obesity and obesogenic environments&lt;/h1&gt;
 
@@ -659,7 +667,11 @@
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/S2214-109X(23)00092-X&#34; target=&#34;_blank&#34;&gt;The framework paper was published in &lt;em&gt;The Lancet Global Health&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.1016/j.cities.2025.105842&#34; target=&#34;_blank&#34;&gt;the residence–commute–workplace study was published in &lt;em&gt;Cities&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;2-covid-19-pandemic&#34;&gt;2 COVID-19 pandemic&lt;/h1&gt;
+&lt;p&gt;To support large-sample metabolic research, we developed an age-sex-ethnicity-specific continuous MetS score based on the five metabolic dysfunction components (waist circumference, triglycerides, HDL-C, mean arterial pressure, and fasting blood glucose), and released an open &lt;a href=&#34;https://gisersqdai.shinyapps.io/mets_severiity_calculator/&#34; target=&#34;_blank&#34;&gt;Shiny calculator&lt;/a&gt;; the related &lt;a href=&#34;https://mp.weixin.qq.com/s/qB6wvBOBShLka_uF8XZrYQ&#34; target=&#34;_blank&#34;&gt;Wechat article&lt;/a&gt; introduces the tool.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1038/s41467-023-42423-y&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Nature Communications&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h1 id=&#34;2-covid-19-pandemic-and-other-infectious-diseases&#34;&gt;2 COVID-19 pandemic and other infectious diseases&lt;/h1&gt;
 
 &lt;p&gt;The COVID-19 pandemic became a natural laboratory for spatial lifecourse health. I built &lt;a href=&#34;http://covid19.gisersqdai.top/en-us/&#34; target=&#34;_blank&#34;&gt;Awesome of COVID-19&lt;/a&gt;, a website collecting COVID-19 research resources, and developed a &lt;a href=&#34;https://gisersqdai.shinyapps.io/COVID19VIS/&#34; target=&#34;_blank&#34;&gt;COVID-19 shiny app&lt;/a&gt; for spatiotemporal visualization.&lt;/p&gt;
 
@@ -687,25 +699,61 @@
 
 &lt;p&gt;&lt;strong&gt;Figure 4. The certificate of outstanding contributions to COVID-19 epidemic prevention and control.&lt;/strong&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;3-health-effects-of-air-pollution-exposure&#34;&gt;3 Health effects of air pollution exposure&lt;/h1&gt;
+&lt;p&gt;Beyond the epidemic in China, we tracked the global spreading of the Omicron variant and flagged the pitfalls of modeling asymptomatic COVID-19 infection that can bias transmission estimates.&lt;/p&gt;
 
-&lt;p&gt;Based on the daily 1-km PM2.5 mapping products, we evaluated the short-term health effects of PM2.5 exposure during the Spring Festival in 25 Yangtze River Delta cities using the attributable fraction (AF) and OD matrices, and further extended the exposure–health chain to long-term chemical constituents and diabesity risks in a national cohort, as well as real-time blood pressure responses measured by wearables.&lt;/p&gt;
+&lt;p&gt;We also examined how hydrological factors directly and interactively shape bacillary dysentery across different geographical regions in central China, extending the spatial lifecourse lens to water-related infectious diseases.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.4081/gh.2022.1083&#34; target=&#34;_blank&#34;&gt;The Omicron study was published in &lt;em&gt;Geospatial Health&lt;/em&gt;&lt;/a&gt;, &lt;a href=&#34;https://doi.org/10.3389/fpubh.2021.593176&#34; target=&#34;_blank&#34;&gt;the asymptomatic modeling study was published in &lt;em&gt;Frontiers in Public Health&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.1016/j.scitotenv.2020.144609&#34; target=&#34;_blank&#34;&gt;the bacillary dysentery study was published in &lt;em&gt;Science of The Total Environment&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h1 id=&#34;3-health-effects-of-natural-environment-exposure-across-the-life-course&#34;&gt;3 Health effects of natural environment exposure across the life course&lt;/h1&gt;
+
+&lt;p&gt;Natural environments—green space, air pollution, and climate—shape health from prenatal life to older age, yet their effects unfold differently across life stages and exposure windows. Following the spatial lifecourse health framework, we examined these effects across the life course: early-life greenness and congenital heart defects, short-term air pollution exposures from adolescents to middle-aged adults, long-term chemical constituents and diabesity in adults and older adults, and climate exposures and cardiometabolic risk in adulthood and older age.&lt;/p&gt;
+
+&lt;h2 id=&#34;green-space-early-life-exposure-and-congenital-heart-defects&#34;&gt;Green space: early-life exposure and congenital heart defects&lt;/h2&gt;
+
+&lt;p&gt;Green space may protect prenatal health beyond amenity value. Using Xiamen birth records from 2016 to 2019, we conducted a case-control study of congenital heart defects (890 pairs after 1:1 propensity score matching) and quantified maternal first-trimester greenness with NDVI and 23 landscape morphology indices. Higher greenness was associated with lower odds of congenital heart defects: large core patches and high connectivity were protective, whereas fragmentation and high edge density were risky, with the associations partly mediated through NO₂ and PM₂.₅. The NDVI–NO₂ relation was non-linear with a population-specific turning point at an NDVI of about 0.46, suggesting morphology-oriented rather than quantity-based greening strategies.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&#34;greenness-chd.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 5. RCS analysis of NDVI in 500 m (top) and the influence mechanisms framework of urban green space on congenital heart defects (bottom).&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.ecoenv.2026.121023&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Ecotoxicology and Environmental Safety&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&#34;air-pollution-short-term-exposure-on-the-move&#34;&gt;Air pollution: short-term exposure on the move&lt;/h2&gt;
+
+&lt;p&gt;For adolescents and children, we measured real-time blood pressure responses to short-term air pollutant exposure with wearable devices, capturing within-day exposure–response dynamics that annual averages conceal. For middle-aged adults, exposure reshapes with festival travel: based on the daily 1-km PM2.5 mapping products, we evaluated the short-term health effects of PM2.5 exposure during the Spring Festival in 25 Yangtze River Delta cities using the attributable fraction (AF) and OD matrices.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;pm25-exposure.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 5. The time variation and OD matrices of AF.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 6. The time variation and OD matrices of AF.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/tpBS511WWOWau5jHaneoZg&#34; target=&#34;_blank&#34;&gt;【建成环境与行为研究】春节期间的PM2.5污染短期暴露健康效应评估——以长三角地区25个城市为例 | 上海城市规划&lt;/a&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.lanwpc.2024.101100&#34; target=&#34;_blank&#34;&gt;The cohort study was published in &lt;em&gt;The Lancet Regional Health – Western Pacific&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.1007/s11524-025-01017-3&#34; target=&#34;_blank&#34;&gt;the wearable study was published in &lt;em&gt;Journal of Urban Health&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1007/s11524-025-01017-3&#34; target=&#34;_blank&#34;&gt;The wearable study was published in &lt;em&gt;Journal of Urban Health&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.11982/j.supr.20200504&#34; target=&#34;_blank&#34;&gt;the application was published in &lt;em&gt;Shanghai Urban Planning Review&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
-&lt;h1 id=&#34;4-built-environment-auditing-and-physical-activity-assessment&#34;&gt;4 Built environment auditing and physical activity assessment&lt;/h1&gt;
+&lt;h2 id=&#34;air-pollution-long-term-chemical-constituents&#34;&gt;Air pollution: long-term chemical constituents&lt;/h2&gt;
+
+&lt;p&gt;For adults and older adults, the exposure–health chain extends from total PM2.5 mass to its chemical constituents: in a national cohort, long-term exposure to PM2.5 constituents was associated with higher risks of diabesity, indicating that the health burden of long-term exposure is sensitive to the chemical composition of the pollution mixture.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.lanwpc.2024.101100&#34; target=&#34;_blank&#34;&gt;The cohort study was published in &lt;em&gt;The Lancet Regional Health – Western Pacific&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h2 id=&#34;climate-exposures-cardiometabolic-risk-in-adulthood-and-older-age&#34;&gt;Climate exposures: cardiometabolic risk in adulthood and older age&lt;/h2&gt;
+
+&lt;p&gt;Climate change completes the lifecourse picture. Using the baseline survey of a large multi-center cohort of 134,403 participants across China, we provided the first individual-level evidence that elevated atmospheric CO₂ (OR = 1.14) and more frequent heatwaves (OR = 1.48) raise diabetes risk among middle-aged and older adults, with body mass index partly mediating the CO₂–diabetes association under heatwave conditions.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&#34;co2-heatwaves-diabetes.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 7. Associations of CO₂ and heatwaves with the risks for diabetes/prediabetes across single-exposure and two-exposure models.&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1186/s12916-026-05197-w&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;BMC Medicine&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;h1 id=&#34;4-built-environment-auditing-travel-behavior-and-well-being-a-lifecourse-perspective&#34;&gt;4 Built environment auditing, travel behavior and well-being: a lifecourse perspective&lt;/h1&gt;
 
 &lt;p&gt;Street view imagery makes it possible to audit built environments at eye level. Through a systematic review of SVI-based built environment auditing tools, we synthesized the audited attributes, the detection models behind them, and their reliability across countries and research groups, and identified standardized tools (such as ANC and MAPS) as the most widely accepted auditing instruments.&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;bea-review-map.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 6. An overview of the studies using different built environment auditing tools in different countries, (a) represents the number of these tools within different countries (in parentheses), (b) represents the number of these tools that have been applied by different groups and in various studies.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 8. An overview of the studies using different built environment auditing tools in different countries, (a) represents the number of these tools within different countries (in parentheses), (b) represents the number of these tools that have been applied by different groups and in various studies.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1080/13658816.2024.2336034&#34; target=&#34;_blank&#34;&gt;The review was published in &lt;em&gt;IJGIS&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
@@ -713,19 +761,23 @@
 
 &lt;p&gt;&lt;img src=&#34;bikeability-framework.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 7. The proposed bikeability framework.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 9. The proposed bikeability framework.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;bikeability-daily.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 8. Average bikeability of Xiamen Island on December 21st, 22nd, 23rd, 24th, and 25th, 2020; the roads highlighted in red indicate lower levels of bikeability, whereas those in green indicate higher levels.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 10. Average bikeability of Xiamen Island on December 21st, 22nd, 23rd, 24th, and 25th, 2020; the roads highlighted in red indicate lower levels of bikeability, whereas those in green indicate higher levels.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;img src=&#34;bikeability-hourly.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 9. Average bikeability of Xiamen Island at 6:00, 7:00, 8:00, and 9:00 a.m.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 11. Average bikeability of Xiamen Island at 6:00, 7:00, 8:00, and 9:00 a.m.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://mp.weixin.qq.com/s/lUi7l5uX8DPr1LQgEibjbw&#34; target=&#34;_blank&#34;&gt;《Int J Appl Earth Obs》发文：基于多源地理空间大数据的时空自行车可行性评估&lt;/a&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.jag.2023.103539&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;International Journal of Applied Earth Observation and Geoinformation&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Beyond physical activity, built environments also shape subjective well-being. Drawing on residential and workplace neighborhood data, we found that mixed land use has opposite associations with subjective well-being through social capital in the two contexts, with marked spatial heterogeneity—suggesting that land-use mix policies should differentiate residential and workplace environments.&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.tbs.2023.100724&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Travel Behaviour and Society&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 
 &lt;h1 id=&#34;5-population-and-demographic-mapping&#34;&gt;5 Population and demographic mapping&lt;/h1&gt;
 
@@ -733,9 +785,17 @@
 
 &lt;p&gt;&lt;img src=&#34;demographic-coverage.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
 
-&lt;p&gt;&lt;strong&gt;Figure 10. Demographic composition data coverage and the distribution of geotagged social media data in Chengdu City.&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Figure 12. Demographic composition data coverage and the distribution of geotagged social media data in Chengdu City.&lt;/strong&gt;&lt;/p&gt;
 
 &lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.apgeog.2025.103708&#34; target=&#34;_blank&#34;&gt;The CGWNN paper was published in &lt;em&gt;Applied Geography&lt;/em&gt;&lt;/a&gt;, and &lt;a href=&#34;https://doi.org/10.1080/13658816.2026.2702485&#34; target=&#34;_blank&#34;&gt;the demographic composition mapping was published in &lt;em&gt;IJGIS&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
+
+&lt;p&gt;Disaggregating census population onto finer grid cells benefits from richer spectral information. We integrated multi-spectral artificial light at night (ALAN) from SDGSAT-1 and developed a spatial Bayesian stacked ensemble (SBSE) model to disaggregate Shanghai census population onto 40 × 40 m grid cells, achieving higher township-level accuracy (R² = 0.783) than conventional greyscale ALAN (R² = 0.661), with the multi-spectral variables contributing most in the interpretability analysis.&lt;/p&gt;
+
+&lt;p&gt;&lt;img src=&#34;alan-population-40m.jpg&#34; alt=&#34;&#34; /&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Figure 13. Population and artificial light at night (ALAN) characteristics in Shanghai (top), the spatial Bayesian stacked ensemble model framework (middle), and comparisons of land use, estimated population, and ALAN (bottom).&lt;/strong&gt;&lt;/p&gt;
+
+&lt;p&gt;&lt;a href=&#34;https://doi.org/10.1016/j.envsoft.2026.107255&#34; target=&#34;_blank&#34;&gt;The paper was published in &lt;em&gt;Environmental Modelling and Software&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;
 </description>
     </item>
     
