@@ -173,7 +173,7 @@ math: true
 
 规则：
 
-- `date` / `date_end` 为报告起止时间（带时区 Z）；全天活动用 `all_day: true`。
+- `date` / `date_end` 为报告起止时间；全天活动用 `all_day: true`。**时区写法（勿真换算）**：站点未配 `timeZone`（Hugo 默认 UTC，页面**原样显示**字段里的时刻），按仓库惯例写**北京时间本地时刻 + Z 后缀**（假 UTC）：下午 16:05 就写 `16:05:00Z`、晚上 21:00 就写 `21:00:00Z`。**不要把北京时间按真 UTC 换算**（减 8 小时），否则页面显示会提前 8 小时变成早上（曾错挂 3 条：CBG2026talks 16:05→08:05Z、GISalon2026talks 21:00→13:00Z、CSUSD4thtalks 17:16→09:16Z，2026-12-03 已全部修正）。
 - 幻灯片 PDF 放 `static/` 根目录，命名与论文共用"年份 + 顺序号"序列并加 `slides` 后缀（如 `202410slides.pdf`），填入 `url_slides`。
 - 可选放 `featured.jpg`；`projects:` 可关联现有项目 slug：`spatial-lifecourse-health`、`urban-carbon-cycle`、`air-pollution-map`、`spatial-temporal-gis-theory`、`virtual-geographical-environment`、`urban-blue-and-green-space`。
 - `links` 中的微博 Follow 链接是**站主个人微博**，所有 talk 条目统一保留（直接用模板中的链接块）。
